@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-11-29T20:17:59.840Z",
+  "items": {
+    "lab:12": {
+      "kind": "lab",
+      "id": "12",
+      "title": "PyTorch: Implement Your Own Gradient Descent Training Step",
+      "difficulty": "medium",
+      "category": "PyTorch Fundamentals",
+      "url": "https://www.deep-ml.com/labs/12",
+      "path": "labs/0012-pytorch-implement-your-own-gradient-descent-training-step",
+      "first_solved_at": "2026-11-29T20:17:54.427Z",
+      "last_pushed_at": "2026-11-29T20:17:54.427Z",
+      "language": "python",
+      "lines": 72
+    }
+  }
+}
