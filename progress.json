@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:17:59.840Z",
+  "generated_at": "2026-11-29T20:51:37.170Z",
   "items": {
     "lab:12": {
       "kind": "lab",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-11-29T20:17:54.427Z",
       "language": "python",
       "lines": 72
+    },
+    "lab:13": {
+      "kind": "lab",
+      "id": "13",
+      "title": "PyTorch: Build a Complete Training Loop",
+      "difficulty": "easy",
+      "category": "PyTorch Fundamentals",
+      "url": "https://www.deep-ml.com/labs/13",
+      "path": "labs/0013-pytorch-build-a-complete-training-loop",
+      "first_solved_at": "2026-11-29T20:51:35.532Z",
+      "last_pushed_at": "2026-11-29T20:51:35.532Z",
+      "language": "python",
+      "lines": 105
     }
   }
 }
