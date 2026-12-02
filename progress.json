@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:54:11.195Z",
+  "generated_at": "2026-12-02T21:34:00.697Z",
   "items": {
     "lab:12": {
       "kind": "lab",
@@ -37,6 +37,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-11-29T20:54:09.732Z",
       "last_pushed_at": "2026-11-29T20:54:09.732Z"
+    },
+    "intuition:too-small-to-store": {
+      "kind": "intuition",
+      "id": "too-small-to-store",
+      "title": "Too small to store",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/too-small-to-store",
+      "path": "intuition/too-small-to-store-too-small-to-store",
+      "first_solved_at": "2026-12-02T21:33:59.665Z",
+      "last_pushed_at": "2026-12-02T21:33:59.665Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
