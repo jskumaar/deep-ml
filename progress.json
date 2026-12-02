@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:34:00.697Z",
+  "generated_at": "2026-12-02T21:37:14.415Z",
   "items": {
     "lab:12": {
       "kind": "lab",
@@ -50,6 +50,19 @@
       "last_pushed_at": "2026-12-02T21:33:59.665Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:how-confused": {
+      "kind": "intuition",
+      "id": "how-confused",
+      "title": "How confused is the model?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/how-confused",
+      "path": "intuition/how-confused-how-confused-is-the-model",
+      "first_solved_at": "2026-12-02T21:37:13.589Z",
+      "last_pushed_at": "2026-12-02T21:37:13.589Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
