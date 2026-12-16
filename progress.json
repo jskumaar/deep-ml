@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:37:14.415Z",
+  "generated_at": "2026-12-16T17:37:18.573Z",
   "items": {
     "lab:12": {
       "kind": "lab",
@@ -63,6 +63,17 @@
       "last_pushed_at": "2026-12-02T21:37:13.589Z",
       "language": "python",
       "lines": 7
+    },
+    "math:218": {
+      "kind": "math",
+      "id": "218",
+      "title": "Sample Averages vs Constant Step Size: Recency Weighting",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/218",
+      "path": "math/0218-sample-averages-vs-constant-step-size-recency-weighting",
+      "first_solved_at": "2026-12-16T17:37:17.211Z",
+      "last_pushed_at": "2026-12-16T17:37:17.211Z"
     }
   }
 }
