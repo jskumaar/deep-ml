@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 0 problems · 2 labs · 2 math · 2 intuition
+**7** solved · 0 problems · 2 labs · 3 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-11-29 | [solution](math/0001-derivatives-and-gradients) |
 | [Sample Averages vs Constant Step Size: Recency Weighting](https://www.deep-ml.com/math-problems/218) | easy | 2026-12-16 | [solution](math/0218-sample-averages-vs-constant-step-size-recency-weighting) |
+| [Gradient Bandits as Stochastic Gradient Ascent](https://www.deep-ml.com/math-problems/219) | medium | 2026-12-16 | [solution](math/0219-gradient-bandits-as-stochastic-gradient-ascent) |
 
 ## Intuition
 
