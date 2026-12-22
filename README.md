@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 0 problems · 2 labs · 3 math · 2 intuition
+**8** solved · 0 problems · 2 labs · 3 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-02 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-02 | [solution](intuition/too-small-to-store-too-small-to-store) |
+| [Two for two](https://www.deep-ml.com/intuition/two-for-two) | easy | 2026-12-22 | [solution](intuition/two-for-two-two-for-two) |
 
 ---
 
